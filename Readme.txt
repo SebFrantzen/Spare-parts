@@ -1,0 +1,1 @@
+A code for checking the spare parts in an inventory, using a while loop and fgets.
